@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Learning Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+        }
+        header {
+            background-color: #262834;
+            color: white;
+            padding: 1%;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 1dvb;
+        }
+        .card {
+            background-color: white;
+            border-radius: 6px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 10px;
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+        }
+        .card h3 {
+            margin-top: 0;
+            font-size: 24px;
+        }
+        .card p {
+            font-size: 18px;
+            color: hsl(184, 100%, 57%);
+        }
+        .card .progress-bar {
+            height: 10px;
+            background-color: #f3f3f3;
+            border-radius: 5px;
+            margin-top: 10px;
+            width: 100%;
+        }
+        .card .progress-bar span {
+            display: block;
+            height: 100%;
+            background-color: #27f02d;
+            width: 70%; /* You can dynamically adjust this value */
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #2a3d66;
+            color: white;
+            padding: 1mm;
+            text-size-adjust: 1px;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .dashboard-nav {
+            background-color: #e1e1e1;
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+        }
+        .dashboard-nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #262834;
+          
+        }
+        .dashboard-nav a:hover {
+            background-color: #5b6d85;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="http://127.0.0.1:3002/frontend/teacher-website/teacher-login/teacher_login.html">teacher dashboard</a>
+    <h1>Student Learning Dashboard</h1>
+    <p>Welcome, Student Name!</p>
+</header>
+
+<div class="dashboard-nav">
+    <a href="#">Personalized Learning</a>
+    <a href="#">Interactive Content</a>
+    <a href="#">Collabrative Learning</a>
+    <a href="#">Progress</a>
+    <a href="#">Announcements</a>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h3>Course Progress</h3>
+        <p>Mathematics - Grade: A</p>
+        <div class="progress-bar">
+            <span style="width: 80%"></span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Recent Assignments</h3>
+       
+        
+    </div>
+
+    <div class="card">
+        <h3>Upcoming Exams</h3>
+        <p>Physics</p>
+    </div>
+
+    <div class="card">
+        <h3>Recent Activities</h3>
+        <p>Completed: 3 Assignments this week</p>
+    </div>
+</div>
+
+<footer>
+   
+</footer>
+
+</body>
+</html>
