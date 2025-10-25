@@ -1,2 +1,1 @@
-# sih
- smart education website
+SHUBHAM SHINDE
